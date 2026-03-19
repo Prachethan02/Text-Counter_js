@@ -1,0 +1,69 @@
+/* Reset + base */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #eaf4ff, #d6e9ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Card container */
+body::before {
+  content: "";
+  position: absolute;
+}
+
+/* Wrapper (optional if you want later) */
+
+/* Textarea styling */
+textarea {
+  width: 380px;
+  height: 130px;
+  padding: 14px;
+  font-size: 16px;
+  border: 2px solid #4a90e2;
+  border-radius: 12px;
+  outline: none;
+  resize: none;
+  background-color: #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+/* Focus animation */
+textarea:focus {
+  border-color: #1c6ed5;
+  box-shadow: 0 0 8px rgba(28, 110, 213, 0.4);
+  transform: scale(1.02);
+}
+
+/* Character count */
+#char-count {
+  margin-top: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* When limit reached */
+#char-count.limit-reached {
+  color: red;
+  font-size: 17px;
+  letter-spacing: 0.5px;
+}
+
+/* Optional: subtle animation when hitting limit */
+#char-count.limit-reached::after {
+  content: " ⚠ Limit reached";
+  font-size: 14px;
+}
+
+/* Center everything nicely */
+body {
+  flex-direction: column;
+}
